@@ -1,0 +1,8 @@
+{
+  "name": "Streamers que acompanho",
+  "description": "Painel pessoal dedicado aos meus streamers favoritos, com lives ao vivo, favoritos, ranking pessoal, hora de Portugal e momentos épicos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
